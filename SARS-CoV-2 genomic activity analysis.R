@@ -21,7 +21,6 @@
 # reproduction number.
 
 # ------------------------------------------------------------------------------
-# Question 1
 # An investigation of the 'Genomes_per_week_in_England' data set
 # ------------------------------------------------------------------------------
 
@@ -99,7 +98,6 @@ ggplot(data_freq, aes(x = date, y = Frequency, fill = LineageClass)) +
 # lineage changes through time.
 
 # ------------------------------------------------------------------------------
-# Question 2
 # Analysing the frequency trajectory of BA.2 using two different data
 # (ONS-CIS and COG-UK)
 # ------------------------------------------------------------------------------
@@ -213,7 +211,6 @@ ggplot(summary_ba2, aes(x = collection_date, y = lineage_frequency, color = data
 # collection.
 
 # ------------------------------------------------------------------------------
-# Question 3
 # Investigating the selective advantages of 3 lineages
 # (B.1.617.2, BA.1, and BA.2)
 # ------------------------------------------------------------------------------
@@ -404,7 +401,6 @@ ggplot(b.617_growth_phase, aes(x = collection_date)) +
 # fixation. Delta is the most virulent strain.
 
 # ------------------------------------------------------------------------------
-# Question 4
 # Regional analysis of the Delta variant
 # ------------------------------------------------------------------------------
 
@@ -507,7 +503,6 @@ print(model_coef)
 # adjacent times.
 
 # ------------------------------------------------------------------------------
-# Question 5
 # In-depth analysis of Delta
 # ------------------------------------------------------------------------------
 
